@@ -1,0 +1,6 @@
+{
+  "name": "IR Music Studio",
+  "description": "AI-Powered Audio Editing & Vocal Separation Studio for isolating vocals, removing background music or noise, enhancing voice clarity, and editing audio offline or via cloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

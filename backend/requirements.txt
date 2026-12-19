@@ -1,0 +1,10 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pydantic==2.10.4
+numpy==2.2.1
+scipy==1.15.0
+# Optional GPU/CPU neural models (uncomment on Linux server with FFmpeg installed):
+# demucs==4.0.1
+# torch>=2.3.0
+# torchaudio>=2.3.0
